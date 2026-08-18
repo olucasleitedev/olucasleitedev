@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Lucas Leite — Engenheiro de Software" width="100%" />
+  <img src="assets/banner.svg" alt="Lucas Leite — Software Engineer" width="100%" />
 </div>
 
 <br />
@@ -7,27 +7,38 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/olucasleite.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://olucasleite.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-leite-dev)
 [![GitHub](https://img.shields.io/badge/olucasleitedev-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/olucasleitedev)
-[![Location](https://img.shields.io/badge/Curitiba%2C%20PR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white)](https://olucasleite.dev)
 
 </div>
 
 ---
 
-### Olá, eu sou o Lucas
+### Sobre
 
-Engenheiro de software no **Grupo Boticário**, construindo plataformas com **Node.js**, **React** e **AWS**.
+Software Engineer no **Grupo Boticário**, com foco em sistemas distribuídos, APIs e plataformas em escala.
 
-Mais de 10 anos em tecnologia: full stack, APIs, microsserviços, modernização de legado e CI/CD em produção.
+Mais de **10 anos** em tecnologia — da sustentação de sistemas críticos à modernização de legado, passando por microsserviços, mensageria e CI/CD em produção. Experiência em retail, fintech e ambientes corporativos.
 
 ```ts
 const lucas = {
   role: "Software Engineer",
   company: "Grupo Boticário",
-  focus: ["Node.js", "React", "TypeScript", "AWS"],
-  also: ["microsserviços", "mensageria", "observabilidade", "CI/CD"],
+  location: "Curitiba, PR",
+  stack: ["Node.js", "TypeScript", "React", "AWS"],
+  interests: ["microsserviços", "event-driven", "observabilidade", "CI/CD"],
 };
 ```
+
+---
+
+### Atuação
+
+- Arquitetura e evolução de **microsserviços** com contratos versionados e ownership claro
+- APIs **REST/GraphQL** com padronização, versionamento e validação de contrato em CI
+- Sistemas **event-driven** (RabbitMQ/Kafka), idempotência e resiliência em consumidores
+- **CI/CD**, containerização e rollout seguro em ambientes de produção
+- Observabilidade e telemetria para detectar degradação pós-deploy
 
 ---
 
@@ -38,48 +49,52 @@ const lucas = {
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <b>Backend</b> · Node.js · NestJS · .NET · Go<br />
+  <b>Frontend</b> · React · Next.js · TypeScript<br />
+  <b>Cloud & Ops</b> · AWS · Docker · Kubernetes · GitHub Actions<br />
+  <b>Dados & Messaging</b> · PostgreSQL · GraphQL · RabbitMQ · Kafka
 </p>
 
 ---
 
-### Projetos em destaque
+### Projetos selecionados
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://github.com/olucasleitedev/commerce-mesh-lab">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=olucasleitedev&repo=commerce-mesh-lab&theme=transparent&hide_border=true&bg_color=00000000" alt="commerce-mesh-lab" />
       </a>
+      <br />
+      <sub>Estudo de Node, React, SQS, idempotência e observabilidade.</sub>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://github.com/olucasleitedev/projeto-go-notas">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=olucasleitedev&repo=projeto-go-notas&theme=transparent&hide_border=true&bg_color=00000000" alt="projeto-go-notas" />
       </a>
+      <br />
+      <sub>Microsserviços em Go com gateway, Postgres por serviço e auditoria assíncrona via Kafka.</sub>
     </td>
   </tr>
   <tr>
-    <td>
+    <td valign="top">
       <a href="https://github.com/olucasleitedev/grpc-microservice-demo">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=olucasleitedev&repo=grpc-microservice-demo&theme=transparent&hide_border=true&bg_color=00000000" alt="grpc-microservice-demo" />
       </a>
+      <br />
+      <sub>Comunicação tipada entre serviços com gRPC e Protocol Buffers.</sub>
     </td>
-    <td>
+    <td valign="top">
       <a href="https://github.com/olucasleitedev/simulador-motor-api">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=olucasleitedev&repo=simulador-motor-api&theme=transparent&hide_border=true&bg_color=00000000" alt="simulador-motor-api" />
       </a>
+      <br />
+      <sub>API Node.js/TypeScript com modelagem de domínio e contratos REST.</sub>
     </td>
   </tr>
 </table>
+
+Mais em **[olucasleite.dev](https://olucasleite.dev)**.
 
 ---
 
@@ -94,6 +109,6 @@ const lucas = {
 
 <div align="center">
 
-**[olucasleite.dev](https://olucasleite.dev)** · você também me encontra como **@olucasleitedev**
+**[olucasleite.dev](https://olucasleite.dev)** · [LinkedIn](https://www.linkedin.com/in/lucas-leite-dev) · [@olucasleitedev](https://github.com/olucasleitedev)
 
 </div>
