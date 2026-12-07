@@ -210,9 +210,9 @@ def about():
     s.text(tx + 20, ty0 + 30, "trace · run 2481", "mono", 12.5, DIM)
     s.css.append(
         "@keyframes row{0%{opacity:0;transform:translateY(5px)}3%{opacity:1;transform:none}86%{opacity:1}92%,100%{opacity:0}}"
-        ".row{opacity:0;animation:row 12s ease-out infinite both}"
+        ".row{animation:row 12s ease-out infinite both}"
         "@keyframes run{0%,33%{opacity:1}34%,100%{opacity:0}}@keyframes done{0%,33%{opacity:0}34%,88%{opacity:1}92%,100%{opacity:0}}"
-        ".run{animation:run 12s infinite}.done{animation:done 12s infinite}"
+        ".run{opacity:0;animation:run 12s infinite}.done{animation:done 12s infinite}"
         "@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}.pulse{animation:pulse 1s ease-in-out infinite}"
     )
     rx = tx + tw - 20
